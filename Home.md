@@ -55,6 +55,7 @@ React - https://reactjs.org/
       "DQ": <Bool>,
       "BrokenBot": <Bool>
     },
+    "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">
     "SmartPlacement": <Bool>,
     "Comments":<string>
   }

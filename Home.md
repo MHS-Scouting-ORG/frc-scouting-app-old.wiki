@@ -29,7 +29,6 @@ React - https://reactjs.org/
       "Mid" : <Number>,
       "Lower" : <Number>
     },
-    "Mobility": ?,
     "LeftCommunity": <Bool>,
     "ChargeStation":<one of "DockedEngaged", "Docked", "Attempted", "None">
   },
@@ -44,8 +43,8 @@ React - https://reactjs.org/
       "Mid" : <Number>,
       "Lower" : <Number>
     },
-    "Accuracy" : ?,
-    "RankingPts": ?,
+    "Accuracy" : <Number>,
+    "RankingPts": <Number>,
     "LeftCommunity": <Bool>,
     "ChargeStation":<one of "DockedEngaged", "Docked", "Attempted", "None", "Parked">
     "Fouls" : {
@@ -55,7 +54,7 @@ React - https://reactjs.org/
       "Red" : <Number>,
       "DQ": <Bool>
     },
-    "SmartPlacement":?,
+    "SmartPlacement": <Bool>,
     "Comments":<string>
   }
 

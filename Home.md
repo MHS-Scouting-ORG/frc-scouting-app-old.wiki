@@ -15,7 +15,7 @@ React - https://reactjs.org/
 
 ```
 {
-  "TeamId" : <The Teeam Number>,
+  "TeamId" : <The Team Number>,
   "RegionalId" : <The Regional Id from Blue Alliance>,
   "MatchId" : <The Match Number from the Regional>,
   "Autonomous": {
@@ -45,14 +45,15 @@ React - https://reactjs.org/
     },
     "Accuracy" : <Number>,
     "RankingPts": <Number>,
-    "LeftCommunity": <Bool>,
     "ChargeStation":<one of "DockedEngaged", "Docked", "Attempted", "None", "Parked">
-    "Fouls" : {
+    "Penalties" : {
+      "Fouls" : <Number>,
       "Tech": <Number>,
-      "Standard": <Number>,
       "Yellow" : <Number>,
       "Red" : <Number>,
-      "DQ": <Bool>
+      "Disabled" : <Bool>,
+      "DQ": <Bool>,
+      "BrokenBot": <Bool>
     },
     "SmartPlacement": <Bool>,
     "Comments":<string>

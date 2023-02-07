@@ -19,29 +19,58 @@ React - https://reactjs.org/
   "RegionalId" : <The Regional Id from Blue Alliance>,
   "MatchId" : <The Match Number from the Regional>,
   "Autonomous": {
-    "Cones": {
-      "Upper": <Number>.
-      "Mid" : <Number>,
-      "Lower" : <Number>
+    "Scored": {
+       "Cones": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
+       "Cubes": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
     },
-    "Cubes": {
-      "Upper": <Number>.
-      "Mid" : <Number>,
-      "Lower" : <Number>
+    "Attempted": {
+      "Cones": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
+       "Cubes": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
     },
+
     "LeftCommunity": <Bool>,
     "ChargeStation":<one of "DockedEngaged", "Docked", "Attempted", "None">
   },
   "TeleOp" : {
-    "Cones": {
-      "Upper": <Number>.
-      "Mid" : <Number>,
-      "Lower" : <Number>
+    "Scored": {
+       "Cones": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
+       "Cubes": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
     },
-    "Cubes": {
-      "Upper": <Number>.
-      "Mid" : <Number>,
-      "Lower" : <Number>
+    "Attempted": {
+      "Cones": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
+       "Cubes": {
+         "Upper": <Number>,
+         "Mid": <Number>,
+         "Lower": <Number>
+       },
     },
     "Accuracy" : <Number>,
     "RankingPts": <Number>,

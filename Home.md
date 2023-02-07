@@ -83,6 +83,7 @@ React - https://reactjs.org/
       "Disabled" : <Bool>,
       "DQ": <Bool>,
       "BrokenBot": <Bool>
+      "NoShow": <Bool>
     },
     "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">
     "SmartPlacement": <Bool>,

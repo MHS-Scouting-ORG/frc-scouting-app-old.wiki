@@ -19,6 +19,7 @@ React - https://reactjs.org/
   "RegionalId" : <The Regional Id from Blue Alliance>,
   "MatchId" : <The Match Number from the Regional>,
   "Autonomous": {
+    "StartPlacement": <Number>,
     "Scored": {
        "Cones": {
          "Upper": <Number>,
@@ -72,9 +73,19 @@ React - https://reactjs.org/
          "Lower": <Number>
        },
     },
-    "Accuracy" : <Number>,
+    "Low Grid Accuracy" : <Number>,
+    "Mid Grid Accuracy" : <Number>,
+    "Upper Grid Accuracy" : <Number>,
     "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
-    "ChargeStation": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> 
+    "Endgame": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> :{
+      <if "DockedEngaged", "Docked", or "Attempted" clicked>: {
+         "Start": <Number>,
+         "End" : <Number>,
+         "Comments": <string>
+       },
+    },
+    "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">,
+    "SmartPlacement": <Bool>,
     "Penalties" : {
       "Fouls" : <Number>,
       "Tech": <Number>,
@@ -85,8 +96,6 @@ React - https://reactjs.org/
       "BrokenBot": <Bool>
       "NoShow": <Bool>
     },
-    "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">
-    "SmartPlacement": <Bool>,
     "Comments":<string>
   }
 

@@ -73,8 +73,8 @@ React - https://reactjs.org/
        },
     },
     "Accuracy" : <Number>,
-    "RankingPts": <Number>,
-    "ChargeStation":<one of "DockedEngaged", "Docked", "Attempted", "None", "Parked">
+    "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
+    "ChargeStation": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> 
     "Penalties" : {
       "Fouls" : <Number>,
       "Tech": <Number>,

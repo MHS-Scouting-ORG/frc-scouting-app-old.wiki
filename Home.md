@@ -81,7 +81,7 @@ React - https://reactjs.org/
       <if "DockedEngaged", "Docked", or "Attempted" clicked>: {
          "Start": <Number>,
          "End" : <Number>,
-         "Comments": <string>
+         "Comments": <string> (tbd)
        },
     },
     "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">,
@@ -93,10 +93,12 @@ React - https://reactjs.org/
       "Red" : <Number>,
       "Disabled" : <Bool>,
       "DQ": <Bool>,
-      "BrokenBot": <Bool>
+      "BrokenBot": <Bool>,
       "NoShow": <Bool>
     },
-    "Comments":<string>
+    "Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation">,
+    "Drive Base Speed": <one of "Slow", "Semi Slow", "Normal", "Fast", "Really Fast">,
+    "Comments": <string>
   }
 
 }

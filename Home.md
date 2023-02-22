@@ -39,7 +39,7 @@ React - https://reactjs.org/
    "LowConesAccuracy" : <Number>,
 
   "Autonomous": {
-    "StartPlacement": <Number>,
+    "AutoPlacement": <Number>,
     "Scored": {
        "Cones": {
          "Upper": <Number>,

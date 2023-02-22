@@ -18,26 +18,6 @@ React - https://reactjs.org/
   "TeamId" : <The Team Number>,
   "RegionalId" : <The Regional Id from Blue Alliance>,
   "MatchId" : <The Match Number from the Regional>,
-
-  "TotalPoints" : <Number>,
-  "TotalGridPoints" : <Number>,
-   "CubeTotalPoints" : <Number>,
-   "ConeTotalPoints" : <Number>,
-   "HighGridPoints" : <Number>,
-   "MidGridPoints" : <Number>,
-   "LowGridPoints" : <Number>,
-   "CubesAccuracy" : <Number>,
-   "ConesAccuracy" : <Number>,
-   "LowAccuracy" : <Number>,
-   "MidAccuracy" : <Number>,
-   "HighAccuracy" : <Number>,
-   "HighCubesAccuracy" : <Number>,
-   "HighConesAccuracy" : <Number>,
-   "MidCubesAccuracy" : <Number>,
-   "MidConesAccuracy" : <Number>,
-   "LowCubesAccuracy" : <Number>,
-   "LowConesAccuracy" : <Number>,
-
   "Autonomous": {
     "SmartPlacement": <Number>,
     "Scored": {
@@ -96,6 +76,21 @@ React - https://reactjs.org/
     "Low Grid Accuracy" : <Number>,
     "Mid Grid Accuracy" : <Number>,
     "Upper Grid Accuracy" : <Number>,
+    "TotalPoints" : <Number>,
+    "TotalGridPoints" : <Number>,
+    "CubeTotalPoints" : <Number>,
+    "ConeTotalPoints" : <Number>,
+    "HighGridPoints" : <Number>,
+    "MidGridPoints" : <Number>,
+    "LowGridPoints" : <Number>,
+    "CubesAccuracy" : <Number>,
+    "ConesAccuracy" : <Number>,
+    "HighCubesAccuracy" : <Number>,
+    "HighConesAccuracy" : <Number>,
+    "MidCubesAccuracy" : <Number>,
+    "MidConesAccuracy" : <Number>,
+    "LowCubesAccuracy" : <Number>,
+    "LowConesAccuracy" : <Number>,
     "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
     "Endgame": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> :{
       <if "DockedEngaged", "Docked", or "Attempted" clicked>: {

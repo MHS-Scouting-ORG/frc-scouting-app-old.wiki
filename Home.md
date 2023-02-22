@@ -73,34 +73,45 @@ React - https://reactjs.org/
          "Lower": <Number>
        },
     },
-    "Low Grid Accuracy" : <Number>,
-    "Mid Grid Accuracy" : <Number>,
-    "Upper Grid Accuracy" : <Number>,
-    "TotalPoints" : <Number>,
-    "TotalGridPoints" : <Number>,
-    "CubeTotalPoints" : <Number>,
-    "ConeTotalPoints" : <Number>,
-    "HighGridPoints" : <Number>,
-    "MidGridPoints" : <Number>,
-    "LowGridPoints" : <Number>,
-    "CubesAccuracy" : <Number>,
-    "ConesAccuracy" : <Number>,
-    "HighCubesAccuracy" : <Number>,
-    "HighConesAccuracy" : <Number>,
-    "MidCubesAccuracy" : <Number>,
-    "MidConesAccuracy" : <Number>,
-    "LowCubesAccuracy" : <Number>,
-    "LowConesAccuracy" : <Number>,
-    "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
     "Endgame": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> :{
       <if "DockedEngaged", "Docked", or "Attempted" clicked>: {
          "Start": <Number>,
          "End" : <Number>,
          "Comments": <string> (tbd)
        },
+     "SmartPlacement": <Bool>,
+     "DriveStrength": <string>,
+     "DriveSpeed": <string>
+
+     "Low Grid Accuracy" : <Number>,
+     "Mid Grid Accuracy" : <Number>,
+     "Upper Grid Accuracy" : <Number>,
+     
+     "TotalPoints" : <Number>,
+     "TotalGridPoints" : <Number>,
+    
+    "CubeTotalPoints" : <Number>,
+    "ConeTotalPoints" : <Number>,
+    
+    "HighGridPoints" : <Number>,
+    "MidGridPoints" : <Number>,
+    "LowGridPoints" : <Number>,
+    
+    "CubesAccuracy" : <Number>,
+    "ConesAccuracy" : <Number>,
+
+    "HighCubesAccuracy" : <Number>,
+    "HighConesAccuracy" : <Number>,
+
+    "MidCubesAccuracy" : <Number>,
+    "MidConesAccuracy" : <Number>,
+
+    "LowCubesAccuracy" : <Number>,
+    "LowConesAccuracy" : <Number>,
+
+    "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
     },
-    "IntakeFrom" : <check multiple of "SingleSubstation", "DoubleSubstation", "Portals", "SlidingShelves", "Ground">,
-    "SmartPlacement": <Bool>,
+    ""Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation">,"
     "Penalties" : {
       "Fouls" : <Number>,
       "Tech": <Number>,
@@ -111,9 +122,8 @@ React - https://reactjs.org/
       "BrokenBot": <Bool>,
       "NoShow": <Bool>
     },
-    "Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation">,
-    "Drive Base Speed": <one of "Slow", "Semi Slow", "Normal", "Fast", "Really Fast">,
-    "Comments": <string>
+    "Comments": <string>,
+    "SummeryComements": <string>
   }
 
 }

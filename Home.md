@@ -115,8 +115,8 @@ React - https://reactjs.org/
     "Penalties" : {
       "Fouls" : <Number>,
       "Tech": <Number>,
-      "Yellow" : <Bool>,
-      "Red" : <Bool>,
+      "Yellow" : <Number>,
+      "Red" : <Number>,
       "Disabled" : <Bool>,
       "DQ": <Bool>,
       "BrokenBot": <Bool>,

@@ -73,41 +73,39 @@ React - https://reactjs.org/
          "Lower": <Number>
        },
     },
-    "Endgame": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked"> :{
-      <if "DockedEngaged", "Docked", or "Attempted" clicked>: {
+    "Endgame": <one of "DockedEngaged", "Docked", "Attempted", "None", "Parked">
+    # Filled In only if EndGame is DockedEngaged, Docked, or Attempted
+    "EndgameTally": {
          "Start": <Number>,
          "End" : <Number>,
          "Comments": <string> (tbd)
+    },
+    "SmartPlacement": <Bool>,
+    "DriveStrength": <string>,
+    "DriveSpeed": <string>
+    "ConesAccuracy" : {
+       "High": <Number>,
+       "Mid" : <Number>,
+       "Low" : <Number>,
+       "Overall": <Number>
+    },
+    "CubesAccuracy" : {
+       "High": <Number>,
+       "Mid" : <Number>,
+       "Low" : <Number>,
+       "Overall": <Number>
+    },
+    "Scoring" : {
+       "Total": <Number>,
+       "GridPoints" : <Number>,
+       "ScoringByPlacement": {
+          "High": <Number>,
+          "Mid" : <Number>,
+          "Low" : <Number>
        },
-     "SmartPlacement": <Bool>,
-     "DriveStrength": <string>,
-     "DriveSpeed": <string>
-
-     "Low Grid Accuracy" : <Number>,
-     "Mid Grid Accuracy" : <Number>,
-     "Upper Grid Accuracy" : <Number>,
-     
-     "TotalPoints" : <Number>,
-     "TotalGridPoints" : <Number>,
-    
-    "CubeTotalPoints" : <Number>,
-    "ConeTotalPoints" : <Number>,
-    
-    "HighGridPoints" : <Number>,
-    "MidGridPoints" : <Number>,
-    "LowGridPoints" : <Number>,
-    
-    "CubesAccuracy" : <Number>,
-    "ConesAccuracy" : <Number>,
-
-    "HighCubesAccuracy" : <Number>,
-    "HighConesAccuracy" : <Number>,
-
-    "MidCubesAccuracy" : <Number>,
-    "MidConesAccuracy" : <Number>,
-
-    "LowCubesAccuracy" : <Number>,
-    "LowConesAccuracy" : <Number>,
+       "Cones": <Number>,
+       "Cubes": <Number>
+    }
 
     "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
     },
@@ -124,7 +122,7 @@ React - https://reactjs.org/
     },
     "Comments": <string>,
     "SummeryComements": <string>
-  }
+
 
 }
 ```

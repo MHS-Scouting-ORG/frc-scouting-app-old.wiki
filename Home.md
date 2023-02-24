@@ -83,6 +83,8 @@ React - https://reactjs.org/
     "SmartPlacement": <Bool>,
     "DriveStrength": <string>,
     "DriveSpeed": <string>
+    },
+
     "ConesAccuracy" : {
        "High": <Number>,
        "Mid" : <Number>,
@@ -105,20 +107,13 @@ React - https://reactjs.org/
        },
        "Cones": <Number>,
        "Cubes": <Number>
-    }
 
-    "RankingPts": <check multiple of "Win", "Tie", "Sustainability Bonus", "Activation Bonus">
+    "RankingPts": <Number>
     },
     ""Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation">,"
-    "Penalties" : {
-      "Fouls" : <Number>,
-      "Tech": <Number>,
-      "Yellow" : <Bool>,
-      "Red" : <Bool>,
-      "Disabled" : <Bool>,
-      "DQ": <Bool>,
-      "BrokenBot": <Bool>,
-      "NoShow": <Bool>
+     "Fouls" : <Number>,
+     "Tech": <Number>,
+    "Penalties" : <check multiple of "Yellow Card", "Red Card", "Disabled" , "DQ" , "BrokenBot", "NoShow">
     },
     "Comments": <string>,
     

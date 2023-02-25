@@ -110,7 +110,7 @@ React - https://reactjs.org/
 
     "RankingPts": <Number>
     },
-    ""Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation">,"
+    "Priorities": <check multiple of "Low", "Mid", "Upper", "Cones", "Cubes", "ChargeStation", "Defense", "SingleSubstation", "DoubleSubstation Portal", "DoubleSubstation Sliding Shelves" >,
      "Fouls" : <Number>,
      "Tech": <Number>,
     "Penalties" : <check multiple of "Yellow Card", "Red Card", "Disabled" , "DQ" , "BrokenBot", "NoShow">

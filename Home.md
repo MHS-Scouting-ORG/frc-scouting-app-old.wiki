@@ -19,6 +19,7 @@ React - https://reactjs.org/
   "RegionalId" : <The Regional Id from Blue Alliance>,
   "MatchId" : <The Match Number from the Regional>,
   "Autonomous": {
+    "AutonomousPlacement": <Number>,
     "SmartPlacement": <Number>,
     "Scored": {
        "Cones": {
